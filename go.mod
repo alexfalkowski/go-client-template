@@ -3,7 +3,7 @@ module github.com/alexfalkowski/go-client-template
 go 1.27.0
 
 require (
-	github.com/alexfalkowski/go-service/v3 v3.41.0
+	github.com/alexfalkowski/go-service/v3 v3.42.0
 	github.com/alexfalkowski/go-signal/v2 v2.2.0
 )
 
