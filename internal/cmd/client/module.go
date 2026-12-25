@@ -2,7 +2,7 @@ package client
 
 import (
 	"github.com/alexfalkowski/go-client-template/internal/config"
-	"github.com/alexfalkowski/go-service/v3/module"
+	"github.com/alexfalkowski/go-service/v4/module"
 	"github.com/alexfalkowski/go-signal/v2"
 )
 
